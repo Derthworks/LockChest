@@ -32,6 +32,7 @@ Lock chests, doors and other blocks by putting a sign on them. No commands neede
 - **Folia support** in the same jar. Also Paper, Spigot and Purpur.
 - **Minecraft 1.20 to 26.4.** The plugin checks what the server can do, not its version name.
 - English and Turkish included, every message can be changed.
+- Free and open source under MIT.
 
 ## Quick start
 
