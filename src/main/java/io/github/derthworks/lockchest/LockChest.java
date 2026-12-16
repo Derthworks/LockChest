@@ -9,8 +9,8 @@ import org.bstats.charts.SimplePie;
 import org.bukkit.plugin.java.JavaPlugin;
 
 public final class LockChest extends JavaPlugin {
-    // bstats.org plugin id. 0 until LockChest is registered there.
-    private static final int BSTATS_ID = 0;
+    // bstats.org plugin id: https://bstats.org/plugin/bukkit/LockChest/36089
+    private static final int BSTATS_ID = 36089;
 
     private Tasks tasks;
     private Messages messages;
