@@ -1,0 +1,36 @@
+name: LockChest
+version: '${project.version}'
+main: io.github.derthworks.lockchest.LockChest
+api-version: '1.20'
+folia-supported: true
+softdepend: [Towny, PlotSquared, SimpleShop]
+description: Lock chests, doors and containers with a sign.
+authors: [derthert]
+website: https://derthworks.com/plugins/lockchest/
+
+commands:
+  lockchest:
+    description: Manage the lock you are looking at
+    usage: /<command> help
+    aliases: [lock]
+    permission: lockchest.use
+
+permissions:
+  lockchest.use:
+    description: Lock blocks with a sign and manage your own locks
+    default: true
+  lockchest.admin:
+    description: Manage every lock, reload and cleanup
+    default: op
+    children:
+      lockchest.bypass: true
+      lockchest.update: true
+  lockchest.bypass:
+    description: Open every locked block
+    default: op
+  lockchest.update:
+    description: See a message on join when a new version is out
+    default: op
+  lockchest.limit.*:
+    description: No limit on locks. Give lockchest.limit.<number> for a limit.
+    default: false

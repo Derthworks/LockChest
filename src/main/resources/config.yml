@@ -1,0 +1,83 @@
+# LockChest by Derthworks
+# Docs: https://docs.derthworks.com/lockchest/
+
+# Language file in plugins/LockChest/lang/. Included: en, tr.
+language: en
+
+storage:
+  # sqlite: a file in plugins/LockChest/. mysql: a shared database, for networks.
+  type: sqlite
+  mysql:
+    host: localhost
+    port: 3306
+    database: lockchest
+    username: root
+    password: ""
+    # Extra JDBC options.
+    options: "useSSL=false&characterEncoding=utf8"
+
+# How a lock sign looks. Four lines, & color codes work.
+# {owner} = owner, {member1} and {member2} = first members (the second shows +N when there are more).
+sign:
+  lines:
+    - "&8[&4Locked&8]"
+    - "&0{owner}"
+    - "&8{member1}"
+    - "&8{member2}"
+
+# Blocks that can be locked, by block id: BEACON or minecraft:beacon.
+# A * matches any part of the id, so new blocks in future Minecraft versions are picked up by themselves.
+# Blocks from mods or data packs are not supported, only Minecraft block ids.
+lockable:
+  - CHEST
+  - TRAPPED_CHEST
+  - "*COPPER_CHEST"
+  - BARREL
+  - "*SHULKER_BOX"
+  - FURNACE
+  - BLAST_FURNACE
+  - SMOKER
+  - HOPPER
+  - DROPPER
+  - DISPENSER
+  - CRAFTER
+  - BREWING_STAND
+  - BEACON
+  - "*_DOOR"
+  - "*_TRAPDOOR"
+  - "*_FENCE_GATE"
+
+# When a chunk loads, check its locks and remove the ones whose block or sign is gone
+# (WorldEdit, map edits). Chunks are never loaded just for this.
+cleanup-on-chunk-load: true
+
+# Remove the locks of players who have not joined for this many days. 0 = never.
+expire-after-days: 0
+
+# Hoppers can only take items from a locked block when they are locked by someone with access.
+hopper-protection: true
+
+# Sound when a lock is made or someone is refused.
+sounds: true
+
+integrations:
+  towny:
+    # In a town, a lock only works while its owner lives in (or is trusted by) that town.
+    owner-must-be-resident: true
+    # Mayors and assistants can remove locks in their town.
+    managers-can-remove: true
+    # Remove the locks in a town when it falls to ruin.
+    remove-locks-on-ruin: true
+  plotsquared:
+    # Remove the locks in a plot when it is cleared or deleted.
+    remove-locks-on-clear: true
+  simpleshop:
+    # Never lock a SimpleShop shop.
+    ignore-shops: true
+
+# Tells staff with lockchest.update when a new version is on Modrinth.
+# It only reads api.modrinth.com and never downloads anything. Install updates yourself.
+update-checker: true
+
+# Anonymous usage statistics through bStats (bstats.org). You can also turn it off for all plugins in plugins/bStats/config.yml.
+metrics: true
