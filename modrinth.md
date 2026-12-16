@@ -1,8 +1,8 @@
-<!-- Modrinth project description. Paste into Modrinth > Settings > Description. Images load from the public CitizensScale repo while LockChest is private. -->
+<!-- Modrinth project description. Paste into Modrinth > Settings > Description. Images load from the GitHub repo. -->
 
 **Put a sign on a chest and it is yours. Share it with friends, keep everyone else out.**
 
-![Folia](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/folia.png) ![Paper](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/paper.png) ![Purpur](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/purpur.png) ![Spigot](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/badges/spigot.png)
+![Folia](https://raw.githubusercontent.com/Derthworks/LockChest/main/docs/images/badges/folia.png) ![Paper](https://raw.githubusercontent.com/Derthworks/LockChest/main/docs/images/badges/paper.png) ![Purpur](https://raw.githubusercontent.com/Derthworks/LockChest/main/docs/images/badges/purpur.png) ![Spigot](https://raw.githubusercontent.com/Derthworks/LockChest/main/docs/images/badges/spigot.png)
 
 Hold a sign, right-click a chest. Done. No command to learn first.
 
@@ -44,6 +44,6 @@ Permissions: `lockchest.use` (everyone), `lockchest.admin`, `lockchest.bypass` (
 
 ## Links
 
-[![Join our Discord](https://raw.githubusercontent.com/Derthworks/CitizensScale/main/docs/images/discord-modrinth.webp)](https://discord.derthworks.com)
+[![Join our Discord](https://raw.githubusercontent.com/Derthworks/LockChest/main/docs/images/discord-modrinth.webp)](https://discord.derthworks.com)
 
-<p align="center">Made by <a href="https://derthworks.com">Derthworks</a>. Free under the MIT license.</p>
+<p align="center">Made by <a href="https://derthworks.com">Derthworks</a>. Free and open source under MIT.</p>
