@@ -2,8 +2,6 @@
 
 Lock chests, doors and other blocks by putting a sign on them. No commands needed to start.
 
-<p align="center"><img src="docs/images/banner.webp" width="720" alt="Derthworks, plugins that keep ticking" /></p>
-
 <!-- Screenshots go in docs/images/. -->
 
 <p align="center">
